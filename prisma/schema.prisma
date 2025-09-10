@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model ProcessedImage {
+  id             String   @id @default(cuid())
+  originalName   String
+  originalImage  Bytes
+  processedImage Bytes
+  imageFormat    String
+  createdAt      DateTime @default(now())
+}
+
+model Image {
+  id             Int      @id @default(autoincrement())
+  original_image Bytes
+  processed_image Bytes
+  file_name      String?
+  file_size      Int?
+  upload_time    DateTime @default(now())
+}
+
+

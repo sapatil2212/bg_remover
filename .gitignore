@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+.next-static/
+next-env.d.ts
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Coverage
+coverage/
+
+# Cache
+.cache/
+.vercel/
+.eslintcache
+stylelint.cache
+
+# Python (services/rembg)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.build/
+.venv/
+venv/
+
+# Docker
+*.pid
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# Dist/Build
+build/
+dist/
+
+# Misc
+*.local
+*.tgz
